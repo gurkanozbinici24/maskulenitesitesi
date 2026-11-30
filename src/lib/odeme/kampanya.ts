@@ -36,9 +36,9 @@ export const HAVALE_KAMPANYA = {
   /** İki fiziksel kitap (koleksiyon seti ve ikili paket) */
   ikiliYuzde: 30,
   /** Tek e-kitap */
-  ekitapYuzde: 17,
+  ekitapYuzde: 30,
   /** İki e-kitap */
-  ikiliEkitapYuzde: 29,
+  ikiliEkitapYuzde: 30,
 };
 
 /** Havale ile ödenecek birim fiyatlar */
@@ -47,9 +47,9 @@ export const HAVALE_KAMPANYA_FIYAT: Partial<Record<UrunId, number>> = {
   "cekicilik-fiziksel": 700,
   "koleksiyon-seti": 1400,
   "ikili-fiziksel": 1400,
-  "vazgecilmez-ekitap": 500,
-  "cekicilik-ekitap": 500,
-  "ikili-ekitap": 850,
+  "vazgecilmez-ekitap": 420,
+  "cekicilik-ekitap": 420,
+  "ikili-ekitap": 840,
 };
 
 /** İki fiziksel kitap havale ile fiyatı (popup ve ödeme ekranı bunu kullanır) */
