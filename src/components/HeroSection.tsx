@@ -45,11 +45,15 @@ function FizikselEtiket({ fiyat }: { fiyat: number }) {
       </span>
       <span className="mt-1 flex items-center gap-1 whitespace-nowrap text-[10px] font-bold normal-case tracking-normal opacity-95 sm:text-[11px]">
         {havale && indirimli < fiyat && <span className="hidden lg:inline">Havale ile ·</span>}
-        <Truck className="h-3.5 w-3.5 flex-shrink-0" strokeWidth={2.4} />
-        Ücretsiz kargo
-        <span className={`opacity-60 ${havale && indirimli < fiyat ? "lg:hidden" : ""}`}>·</span>
+        {!(havale && indirimli < fiyat) && (
+          <>
+            <Truck className="h-3.5 w-3.5 flex-shrink-0" strokeWidth={2.4} />
+            Ücretsiz kargo
+            <span className="opacity-60">·</span>
+          </>
+        )}
         {havale && indirimli < fiyat ? (
-          <span className="lg:hidden">İsme özel imzalı</span>
+          <span>İsme özel imzalı</span>
         ) : kampanya ? (
           <>
             <Gift className="h-3.5 w-3.5 flex-shrink-0" strokeWidth={2.4} />
