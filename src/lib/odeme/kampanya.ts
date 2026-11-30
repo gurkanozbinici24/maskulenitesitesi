@@ -36,9 +36,9 @@ export const HAVALE_KAMPANYA = {
   /** İki fiziksel kitap (koleksiyon seti ve ikili paket) */
   ikiliYuzde: 30,
   /** Tek e-kitap */
-  ekitapYuzde: 33,
+  ekitapYuzde: 17,
   /** İki e-kitap */
-  ikiliEkitapYuzde: 38,
+  ikiliEkitapYuzde: 29,
 };
 
 /** Havale ile ödenecek birim fiyatlar */
