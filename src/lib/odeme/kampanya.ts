@@ -23,8 +23,8 @@ export const HEDIYE_EKITAP: Partial<Record<UrunId, UrunId>> = {
 
 /**
  * 24 saatlik havale / EFT indirimi. Yalnızca havale ile ödemede geçerlidir; kartla ödemede fiyat değişmez.
- * Tek fiziksel kitap 1000 -> 700 TL (%30), iki fiziksel kitap 2000 -> 1400 TL (%30),
- * e-kitap 600 -> 400 TL (%33), iki e-kitap 1200 -> 750 TL (%38). Kargo ücretsiz.
+ * Tek fiziksel kitap 1000 -> 600 TL (%40), iki fiziksel kitap 2000 -> 1000 TL (%50),
+ * e-kitap 600 -> 420 TL (%30), iki e-kitap 1200 -> 840 TL (%30).
  * Süre dolunca indirim, bant ve rozetler kendiliğinden kapanır.
  * Fiyat sunucuda buradan hesaplanır; tarayıcıdan gelen tutara güvenilmez.
  */
@@ -32,9 +32,9 @@ export const HAVALE_KAMPANYA = {
   bas: "2026-11-30T10:50:00+03:00",
   bitis: "2026-12-01T10:50:00+03:00",
   /** Tek fiziksel kitap */
-  kitapYuzde: 30,
+  kitapYuzde: 40,
   /** İki fiziksel kitap (koleksiyon seti ve ikili paket) */
-  ikiliYuzde: 30,
+  ikiliYuzde: 50,
   /** Tek e-kitap */
   ekitapYuzde: 30,
   /** İki e-kitap */
@@ -43,17 +43,17 @@ export const HAVALE_KAMPANYA = {
 
 /** Havale ile ödenecek birim fiyatlar */
 export const HAVALE_KAMPANYA_FIYAT: Partial<Record<UrunId, number>> = {
-  "vazgecilmez-fiziksel-yenilenmis": 700,
-  "cekicilik-fiziksel": 700,
-  "koleksiyon-seti": 1400,
-  "ikili-fiziksel": 1400,
+  "vazgecilmez-fiziksel-yenilenmis": 600,
+  "cekicilik-fiziksel": 600,
+  "koleksiyon-seti": 1000,
+  "ikili-fiziksel": 1000,
   "vazgecilmez-ekitap": 420,
   "cekicilik-ekitap": 420,
   "ikili-ekitap": 840,
 };
 
 /** İki fiziksel kitap havale ile fiyatı (popup ve ödeme ekranı bunu kullanır) */
-export const HAVALE_IKILI_FIYAT = 1400;
+export const HAVALE_IKILI_FIYAT = 1000;
 
 export const havaleKampanyaBitisMs = () => Date.parse(HAVALE_KAMPANYA.bitis);
 export const havaleKampanyaAktif = (t: number = Date.now()) =>

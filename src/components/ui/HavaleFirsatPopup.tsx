@@ -28,7 +28,7 @@ const isaretle = () => {
 
 /**
  * 24 saatlik havale kampanyası sürerken, bir tarayıcı oturumunda bir kez çıkan ekran:
- * iki fiziksel kitap 2000 TL yerine havale ile 1400 TL, kargo ücretsiz. "Hemen al" doğrudan havale ödeme ekranını açar.
+ * iki fiziksel kitap 2000 TL yerine havale ile 1000 TL. "Hemen al" doğrudan havale ödeme ekranını açar.
  * Ödeme sayfasında ve yönetim panelinde gösterilmez.
  */
 export default function HavaleFirsatPopup() {
@@ -92,7 +92,7 @@ export default function HavaleFirsatPopup() {
         </div>
         <p className="mt-5 text-zinc-500 line-through decoration-crimson-500 decoration-2">{HAVALE_REFERANS_FIYAT["koleksiyon-seti"]} TL</p>
         <p className="font-mono text-4xl font-black text-white">{HAVALE_IKILI_FIYAT} TL</p>
-        <p className="mt-2 text-[15px] font-bold text-emerald-300">Kargo ücretsiz! · İsme özel imzalı</p>
+        <p className="mt-2 text-[15px] font-bold text-emerald-300">İsme özel imzalı</p>
         <p className="mt-1 text-[13px] text-zinc-400">Yalnızca havale / EFT ile geçerli</p>
 
         <div className="mt-5 rounded-xl border border-gold-500/40 bg-black/50 px-4 py-3">
