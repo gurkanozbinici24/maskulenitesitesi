@@ -22,15 +22,15 @@ export const HEDIYE_EKITAP: Partial<Record<UrunId, UrunId>> = {
 };
 
 /**
- * 4 saatlik havale / EFT indirimi. Yalnızca havale ile ödemede geçerlidir; kartla ödemede fiyat değişmez.
+ * 24 saatlik havale / EFT indirimi. Yalnızca havale ile ödemede geçerlidir; kartla ödemede fiyat değişmez.
  * Tek fiziksel kitap 1000 -> 700 TL (%30), iki fiziksel kitap 2000 -> 1400 TL (%30),
  * e-kitap 600 -> 400 TL (%33), iki e-kitap 1200 -> 750 TL (%38). Kargo ücretsiz.
  * Süre dolunca indirim, bant ve rozetler kendiliğinden kapanır.
  * Fiyat sunucuda buradan hesaplanır; tarayıcıdan gelen tutara güvenilmez.
  */
 export const HAVALE_KAMPANYA = {
-  bas: "2026-11-27T17:30:00+03:00",
-  bitis: "2026-11-28T13:30:00+03:00",
+  bas: "2026-11-30T10:50:00+03:00",
+  bitis: "2026-12-01T10:50:00+03:00",
   /** Tek fiziksel kitap */
   kitapYuzde: 30,
   /** İki fiziksel kitap (koleksiyon seti ve ikili paket) */
