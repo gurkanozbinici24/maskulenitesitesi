@@ -29,8 +29,8 @@ export const HEDIYE_EKITAP: Partial<Record<UrunId, UrunId>> = {
  * Fiyat sunucuda buradan hesaplanır; tarayıcıdan gelen tutara güvenilmez.
  */
 export const HAVALE_KAMPANYA = {
-  bas: "2026-12-01T12:04:00+03:00",
-  bitis: "2026-12-01T16:05:00+03:00",
+  bas: "2026-12-01T16:24:00+03:00",
+  bitis: "2026-12-01T18:24:00+03:00",
   /** Tek fiziksel kitap */
   kitapYuzde: 40,
   /** İki fiziksel kitap (koleksiyon seti ve ikili paket) */
