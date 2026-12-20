@@ -7,6 +7,7 @@ import { ThemeButton } from "./ui/ThemeSystem";
 import { useCekicilikLaunchStatus } from "./ui/BookCountdown";
 import { KART_ODEME_AKTIF } from "@/config/cekicilikConfig";
 import { useHavaleKampanya, useKampanya } from "./ui/KampanyaGeriSayim";
+import { HAVALE_IKILI_FIYAT } from "@/lib/odeme/kampanya";
 
 export default function Navbar() {
   const [isScrolled, setIsScrolled] = useState(false);
@@ -43,7 +44,7 @@ export default function Navbar() {
         </span>
         <span className="text-gold-300 font-extrabold text-[10px] sm:text-xs tracking-[0.08em] sm:tracking-[0.14em] uppercase whitespace-nowrap truncate">
           {havaleKampanya && KART_ODEME_AKTIF
-            ? `🔥 24 SAAT FIRSAT · HAVALE İLE İKİ KİTAP 1000 TL · ${havaleKampanya.kalan}`
+            ? `🔥 24 SAAT FIRSAT · TÜM KİTAPLARDA %35 · HAVALE İLE İKİ KİTAP ${HAVALE_IKILI_FIYAT} TL · ${havaleKampanya.kalan}`
             : kampanya && KART_ODEME_AKTIF
             ? `🎁 FİZİKSEL KİTABA E-KİTAP HEDİYE · ${kampanya.kalan}`
             : KART_ODEME_AKTIF && mesaj === 1
